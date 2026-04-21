@@ -1,0 +1,1 @@
+function createPerson(name){return {name:name};} let p1=createPerson("Sajid"); console.log(p1);

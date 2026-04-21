@@ -1,0 +1,1 @@
+let value="Hello"; console.log(typeof value); value=100; console.log(typeof value);

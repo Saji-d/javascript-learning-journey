@@ -1,0 +1,1 @@
+let person={name:"Sajid",age:22}; console.log(person.name);

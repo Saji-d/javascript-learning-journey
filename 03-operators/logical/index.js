@@ -1,0 +1,1 @@
+let isAdult=true, hasTicket=false; console.log(isAdult&&hasTicket, isAdult||hasTicket);

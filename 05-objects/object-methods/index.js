@@ -1,0 +1,1 @@
+let person={name:"Sajid", greet(){console.log("Hello "+this.name);}}; person.greet();

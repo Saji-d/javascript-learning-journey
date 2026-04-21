@@ -1,0 +1,1 @@
+console.log("Running inside browser"); alert("JS is working");

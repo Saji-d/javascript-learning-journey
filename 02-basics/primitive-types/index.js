@@ -1,0 +1,1 @@
+let name="Sajid"; let age=22; let isStudent=true; console.log(typeof name, typeof age, typeof isStudent);

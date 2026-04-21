@@ -1,0 +1,1 @@
+let role="admin"; switch(role){case "admin": console.log("Full access"); break; default: console.log("Guest");}
