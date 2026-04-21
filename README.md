@@ -1,7 +1,6 @@
 # JavaScript Learning Journey
 
-This repository contains all practice files and exercises I built while completing the course:  
-**JavaScript Basics for Beginners**
+This repository contains all practice files and exercises I built while completing the course: **JavaScript Basics for Beginners**
 
 These works were completed during my **BSS Internship learning journey**, where I focused on building a strong foundation in JavaScript and understanding core programming concepts.
 
